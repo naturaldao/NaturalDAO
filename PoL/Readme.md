@@ -18,7 +18,7 @@ Version 1.0.9
 
 # 发布处列表
 
-[知乎：https://www.zhihu.com/pin/2054928606829270259](https://www.zhihu.com/pin/2054928606829270259)
+[知乎](https://zhuanlan.zhihu.com/p/2095077495074731326?share_code=aVaoK8t33TVk&utm_psn=2120288340498985779)
 
 # 协作者和讨论用大模型说明
 
