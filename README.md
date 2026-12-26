@@ -93,8 +93,8 @@ This repository hosts the Chinese and English Proof of Love2 theory and developm
 
 | 文档 | 说明 |
 | :--- | :--- |
-| [爱2证明 version 1.0](PoL/Readme.md) | 自然道的基础理论（中文） |
-| [Proof of Love2 version 1.0](PoLEn/Readme.md) | Foundational theory (English) |
+| [爱2证明 version 1.0.9](PoL/Readme.md) | 自然道的基础理论（中文） |
+| [Proof of Love2 version 1.0.9](PoLEn/Readme.md) | Foundational theory (English) |
 
 ---
 

@@ -87,6 +87,7 @@ def enc(page: str) -> str:
 class Doc:
     def __init__(self, src: Path, rel_repo: str, lang: str, label: str):
         self.src = src                # 本地绝对路径
+        self.body = src.read_text(encoding="utf-8")
         self.rel_repo = rel_repo      # 相对仓库根，如 "PoL/0. 前言.md"
         self.lang = lang
         self.label = label
@@ -279,7 +280,11 @@ def sort_key(d: Doc):
 def build_nav(docs: list[Doc], with_intro: bool) -> str:
     lines: list[str] = []
     for s in SOURCES:
-        group = sorted((d for d in docs if d.lang == s["lang"]), key=sort_key)
+        # Keep the old URLs readable while listing only current chapters.
+        group = sorted(
+            (d for d in docs if d.lang == s["lang"] and not d.body.startswith("<!-- superseded -->")),
+            key=sort_key,
+        )
         if not group:
             continue
         chapters = [d for d in group if d.num is not None]
@@ -343,7 +348,7 @@ def main() -> int:
 
     desired: dict[str, str] = {}
     for d in docs:
-        body = transform(d.src.read_text(encoding="utf-8"), d, res).rstrip("\n") + "\n"
+        body = transform(d.body, d, res).rstrip("\n") + "\n"
         if not a.no_footer:
             body += footer(d, a.repo, a.branch)
         desired[f"{d.page}.md"] = f"{MARKER}\n\n{body}"
