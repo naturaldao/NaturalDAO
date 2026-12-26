@@ -17,7 +17,7 @@ The foundational theory of NaturalDAO is called Proof of Love2 (PoL2). It was fi
 
 # Where this work is published
 
-[Zhihu](https://www.zhihu.com/pin/2054928606829270259)
+[Zhihu](https://zhuanlan.zhihu.com/p/2095077495074731326?share_code=aVaoK8t33TVk&utm_psn=2120288340498985779)
 
 # Credits and language models used in discussions
 
