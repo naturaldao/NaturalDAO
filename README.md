@@ -115,6 +115,6 @@ This repository hosts the Chinese and English Proof of Love2 theory and developm
 
 ## ⚖️ 许可证 · License
 
-本项目遵循共识机制爱2证明。
+本项目遵循[爱2证明公共资源协议](/NaturalDAO/blob/main/PoL/6.%20%E7%88%B12%E8%AF%81%E6%98%8E%E5%85%AC%E5%85%B1%E8%B5%84%E6%BA%90%E5%8D%8F%E8%AE%AE.md)。
 
-This project is released under the consensus of Proof of Love2.
+This project is released under [PoL2 Public Resources Protocol（PoL2PRP）](## PoL2 Public Resources Protocol).
